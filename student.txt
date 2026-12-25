@@ -1,0 +1,4 @@
+Student Management System
+student name : sindhu
+USN : 4GW25CS104
+Department : CSE
